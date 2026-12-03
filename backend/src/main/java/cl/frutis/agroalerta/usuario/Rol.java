@@ -6,3 +6,4 @@ public enum Rol {
     SUPERVISOR,
     GERENTE
 }
+// Esto es un mensaje para poner a prueba el commit de git desde la app de Android Studio.
